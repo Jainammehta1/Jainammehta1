@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hi 👋 I'm Jainam<br><br>🎓 BSc IT Student at Mumbai University<br>💻 Passionate about **Data Analytics and Web Development**<br><br>I enjoy working with data and building web applications that solve real-world problems. I like analyzing data, creating meaningful insights, and developing efficient backend systems.<br><br>### 🔧 Skills<br><br>* **Programming:** Python, Java, C#, PHP, JavaScript<br>* **Web Development:** HTML, CSS, JavaScript, ASP.NET<br>* **Database:** MySQL, SQL<br>* **Data Analytics:** Excel, Data Cleaning, Data Visualization, SQL Queries<br><br>### 🚀 Projects<br><br>* 📊 **AI Healthcare System** – A smart healthcare platform with patient management and AI chatbot features.<br>* 📄 **Resume Builder** – A web application to generate professional resumes dynamically.<br>* 📰 **AI News Article Summarizer** – A system that summarizes news using AI.<br><br>### 🌱 Currently Learning<br><br>* Advanced **Data Analytics techniques**<br>* Improving **backend development and database design**<br><br>📫 Always interested in learning new technologies and collaborating on innovative projects.<br>
+ Hi 👋 I'm Jainam<br><br>🎓 BSc IT Student at Mumbai University<br>💻 Passionate about **Data Analytics and Web Development**<br><br>I enjoy working with data and building web applications that solve real-world problems. I like analyzing data, creating meaningful insights, and developing efficient backend systems.<br><br> 🔧 Skills<br><br>* **Programming:** Python, Java, C#, PHP, JavaScript<br>* **Web Development:** HTML, CSS, JavaScript, ASP.NET<br>* **Database:** MySQL, SQL<br>* **Data Analytics:** Excel, Data Cleaning, Data Visualization, SQL Queries<br><br>### 🚀 Projects<br><br>* 📊 **AI Healthcare System** – A smart healthcare platform with patient management and AI chatbot features.<br>* 📄 **Resume Builder** – A web application to generate professional resumes dynamically.<br>* 📰 **AI News Article Summarizer** – A system that summarizes news using AI.<br><br> 🌱 Currently Learning<br><br>* Advanced **Data Analytics techniques**<br>* Improving **backend development and database design**<br><br>📫 Always interested in learning new technologies and collaborating on innovative projects.<br>
 
 
 ## 🌐 Socials:
@@ -15,4 +15,4 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=Jainammehta1&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
