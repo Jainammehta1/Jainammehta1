@@ -1,5 +1,62 @@
-# 💫 About Me:
- Hi 👋 I'm Jainam<br><br>🎓 BSc IT Student at Mumbai University<br>💻 Passionate about **Data Analytics and Web Development**<br><br>I enjoy working with data and building web applications that solve real-world problems. I like analyzing data, creating meaningful insights, and developing efficient backend systems.<br><br> 🔧 Skills<br><br>* **Programming:** Python, Java, C#, PHP, JavaScript<br>* **Web Development:** HTML, CSS, JavaScript, ASP.NET<br>* **Database:** MySQL, SQL<br>* **Data Analytics:** Excel, Data Cleaning, Data Visualization, SQL Queries<br><br>### 🚀 Projects<br><br>* 📊 **AI Healthcare System** – A smart healthcare platform with patient management and AI chatbot features.<br>* 📄 **Resume Builder** – A web application to generate professional resumes dynamically.<br>* 📰 **AI News Article Summarizer** – A system that summarizes news using AI.<br><br> 🌱 Currently Learning<br><br>* Advanced **Data Analytics techniques**<br>* Improving **backend development and database design**<br><br>📫 Always interested in learning new technologies and collaborating on innovative projects.<br>
+Hi 👋 I’m Jainam
+
+🎓 B.Sc. Information Technology Student at Mumbai University
+💻 Aspiring Data Analyst | Backend Developer | Tech Enthusiast
+
+I am a highly motivated and detail-oriented IT student with a strong passion for Data Analytics and Web Development. I enjoy working on real-world problems where I can apply both analytical thinking and technical skills to build meaningful solutions. My interest lies in transforming raw data into valuable insights and developing efficient, scalable web applications that enhance user experience and decision-making.
+
+I have built a solid foundation in programming, database management, and web technologies, and I continuously strive to improve my skills by working on practical projects. I am particularly interested in backend development, API design, and integrating AI-driven features into applications.
+
+🔧 Technical Skills
+
+Programming Languages
+Python, Java, C#, PHP, JavaScript
+
+Web Development
+HTML, CSS, JavaScript, ASP.NET
+Building responsive and user-friendly web interfaces
+
+Backend Development
+Experience in developing backend systems, handling server-side logic, and integrating APIs
+
+Database Management
+MySQL, SQL
+Designing databases, writing optimized queries, and managing structured data
+
+Data Analytics
+Excel, Data Cleaning, Data Visualization, SQL Queries
+Analyzing datasets, identifying patterns, and presenting insights in a clear and meaningful way
+
+🚀 Projects
+
+AI Healthcare System
+Developed a smart healthcare platform designed to streamline hospital operations. The system includes patient registration, appointment scheduling, record management, and an AI-powered chatbot that assists users with basic medical queries. The project focuses on improving efficiency, reducing manual errors, and enhancing patient experience through automation and intelligent features.
+
+Resume Builder
+Created a dynamic web application that allows users to generate professional resumes by entering their details. The system stores user data in a database and provides a clean, structured, and downloadable resume format. The project demonstrates skills in backend processing, data handling, and user interface design.
+
+AI News Article Summarizer
+Built an intelligent system that automatically summarizes news articles using AI techniques. The application processes large text data and extracts key information, helping users quickly understand the essence of news content. This project highlights my interest in combining AI with real-world applications.
+
+🌱 Currently Learning
+
+Advanced Data Analytics
+Focusing on improving data analysis techniques, visualization tools, and statistical understanding to derive deeper insights from data
+
+Backend Development and System Design
+Learning to design scalable systems, optimize performance, and improve database architecture
+
+Modern Technologies
+Exploring new frameworks, tools, and AI integrations to stay updated with industry trends
+
+📫 Career Objective
+
+I am seeking opportunities where I can apply my technical knowledge, enhance my problem-solving abilities, and grow as a professional in the field of Data Analytics and Software Development. I aim to contribute to innovative projects, learn from experienced professionals, and build impactful solutions that make a difference.
+
+🤝 Let’s Connect
+
+I am always open to learning new technologies, collaborating on exciting projects, and contributing to innovative ideas. If you are working on something interesting or looking for a dedicated team member, feel free to connect with me.
+
 
 
 ## 🌐 Socials:
